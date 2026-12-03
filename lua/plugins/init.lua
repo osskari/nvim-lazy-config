@@ -1,5 +1,6 @@
 require("plugins.cmp")
 require("plugins.fzf")
+require("plugins.lsp")
 require("plugins.mini")
 require("plugins.oil")
 require("plugins.snacks")
