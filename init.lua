@@ -7,3 +7,4 @@ require("autocmd")
 -- colorscheme
 require("colorscheme")
 
+require("plugins")
