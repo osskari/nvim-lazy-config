@@ -20,6 +20,10 @@
       "rev": "a5af21be006e596d144c7eb5ec85df832b994604",
       "src": "https://github.com/ibhagwan/fzf-lua"
     },
+    "mini.nvim": {
+      "rev": "e20f228837f8c18e5df54305f801d85f18142b73",
+      "src": "https://github.com/nvim-mini/mini.nvim"
+    },
     "oil.nvim": {
       "rev": "b01b38ee78db96404c139f6c8f50a44be55fe66e",
       "src": "https://github.com/stevearc/oil.nvim"
