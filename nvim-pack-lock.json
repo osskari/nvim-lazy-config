@@ -12,6 +12,10 @@
       "rev": "edefef779ab08ce1a4a404713e3012b0d202bd35",
       "src": "https://github.com/catppuccin/nvim"
     },
+    "easy-dotnet.nvim": {
+      "rev": "b44a8672706c14298876330bc405271220af6aa0",
+      "src": "https://github.com/GustavEikaas/easy-dotnet.nvim"
+    },
     "friendly-snippets": {
       "rev": "7a1c9f7897a4eb078b157a04c7af81e5869215b1",
       "src": "https://github.com/rafamadriz/friendly-snippets"
