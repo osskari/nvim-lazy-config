@@ -1,4 +1,5 @@
 require('plugins.cmp')
+require('plugins.dadbod-ui')
 require('plugins.easydotnet')
 require('plugins.fzf')
 require('plugins.harpoon')

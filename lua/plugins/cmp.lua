@@ -41,6 +41,7 @@ cmp.setup({
       sql = { "dadbod" },
     },
     providers = {
+      dadbod = { name = "Dadbod", module = "vim_dadbod_completion.blink" },
       snippets = {
         opts = {
           friendly_snippets = true,
