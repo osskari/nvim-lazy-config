@@ -73,6 +73,10 @@
       "rev": "81d83444d3ad56f613b70510a54313b44963a868",
       "src": "https://github.com/romus204/tree-sitter-manager.nvim"
     },
+    "trouble.nvim": {
+      "rev": "2013559c707ee997a205b29fb21cdde058bb9ad7",
+      "src": "https://github.com/folke/trouble.nvim"
+    },
     "vim-dadbod": {
       "rev": "6d1d41da4873a445c5605f2005ad2c68c99d8770",
       "src": "https://github.com/tpope/vim-dadbod"
