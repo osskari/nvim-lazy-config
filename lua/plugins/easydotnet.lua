@@ -6,4 +6,8 @@ vim.pack.add({
   utils.github_url('folke', 'snacks.nvim'),
 })
 
-require('easy-dotnet').setup()
+require('easy-dotnet').setup({
+  test_runner = {
+    auto_start_testrunner = false,
+  }
+})
