@@ -17,5 +17,6 @@ neotest.setup({
 
 vim.keymap.set('n', '<leader>tr', neotest.run.run)
 vim.keymap.set('n', '<leader>tf', function() neotest.run.run(vim.fn.expand('%')) end)
+vim.keymap.set('n', '<leader>td', function () neotest.run.run({vim.fn.expand("%"), strategy = "dap"}) end)
 vim.keymap.set('n', '<leader>tl', neotest.run.run_last)
 vim.keymap.set('n', '<leader>ts', neotest.summary.toggle)

@@ -1,10 +1,6 @@
--- opts
-require("opts")
--- base keybinds
-require("keymap")
--- base autocmds
-require("autocmd")
--- colorscheme
-require("colorscheme")
-
-require("plugins")
+require('opts')
+require('keymap')
+require('autocmd')
+require('colorscheme')
+require('plugins')
+require('languages')

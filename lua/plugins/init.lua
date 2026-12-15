@@ -1,6 +1,6 @@
 require('plugins.cmp')
 require('plugins.dadbod-ui')
-require('plugins.easydotnet')
+require('plugins.debugger')
 require('plugins.filetree')
 require('plugins.fzf')
 require('plugins.harpoon')
