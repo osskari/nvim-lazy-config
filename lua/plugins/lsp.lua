@@ -66,5 +66,3 @@ vim.api.nvim_create_autocmd("LspAttach", {
     keymap("n", "<leader>fi", fzf.lsp_implementations, opts)
   end,
 })
-
-vim.lsp.enable('tsc')
